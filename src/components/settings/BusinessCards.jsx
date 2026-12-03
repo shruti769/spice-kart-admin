@@ -65,7 +65,7 @@ function Check({ on, label, onChange, disabled }) {
 // ─── Payments & tax ──────────────────────────────────────────────────────────────────────
 export function PaymentsCard({ form, set, errors, disabled, dirty }) {
   const brand = (k, on) => set({ card_brands: on ? CARD_BRANDS.map(([b]) => b).filter((b) => b === k || form.card_brands.includes(b)) : form.card_brands.filter((b) => b !== k) })
-  const methods = [form.accept_card, form.accept_apple_pay, form.accept_google_pay, form.accept_payid].filter(Boolean).length
+  const methods = [form.accept_card, form.accept_apple_pay, form.accept_google_pay].filter(Boolean).length
   return (
     <div data-section="payments" style={cardStyle}>
       <CardTitle title="Payments & tax" dirty={dirty} />

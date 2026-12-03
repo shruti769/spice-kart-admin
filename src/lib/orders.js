@@ -32,7 +32,7 @@ export const STATUS_PILL = {
   delivered: ['#0B6B33', '#E9F6E3'],
   cancelled: ['#A93826', '#FAEDEA'],
 }
-export const PAYMENT_LABEL = { card: 'Card', apple_pay: 'Apple Pay', google_pay: 'Google Pay', payid: 'PayID', wallet: 'Wallet' }
+export const PAYMENT_LABEL = { card: 'Card', apple_pay: 'Apple Pay', google_pay: 'Google Pay', wallet: 'Wallet' }
 export const PAYMENT_STATUS_PILL = {
   pending: ['Unpaid', '#8A6100', '#FBF1DE'],
   paid: ['Paid', '#0B6B33', '#E9F6E3'],

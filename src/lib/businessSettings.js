@@ -7,7 +7,7 @@ import { useRealtime } from './notifications'
 // One row of `public.business_settings` (schema + enforcement: supabase/business_settings.sql).
 
 export const CARD_BRANDS = [['visa', 'Visa'], ['mastercard', 'Mastercard'], ['amex', 'Amex']]
-export const WALLETS = [['accept_apple_pay', 'Apple Pay'], ['accept_google_pay', 'Google Pay'], ['accept_payid', 'PayID']]
+export const WALLETS = [['accept_apple_pay', 'Apple Pay'], ['accept_google_pay', 'Google Pay']]
 
 function friendly(error) {
   if (error.code === '42P01' || error.code === 'PGRST205' || error.code === 'PGRST202') {
